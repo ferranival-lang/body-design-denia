@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ferranival-lang.github.io/body-design-denia/sitemap.xml

@@ -229,7 +229,7 @@ main:focus{outline:none}
 .field{display:grid;gap:8px}
 .field label{font-weight:600;font-size:15px}
 .opt{font-weight:400;color:var(--text-secondary)}
-.field input,.field select{min-height:50px;width:100%;border-radius:12px;border:1px solid rgba(242,244,247,.28);background:var(--canvas);padding:0 14px;font-size:16px;transition:border-color .2s var(--e-out),box-shadow .2s var(--e-out)}
+.field input,.field select{min-height:50px;width:100%;border-radius:12px;border:1px solid rgba(242,244,247,.42);background:var(--canvas);padding:0 14px;font-size:16px;transition:border-color .2s var(--e-out),box-shadow .2s var(--e-out)}
 .field select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--text-secondary) 50%),linear-gradient(135deg,var(--text-secondary) 50%,transparent 50%);background-position:calc(100% - 20px) 22px,calc(100% - 15px) 22px;background-size:5px 5px;background-repeat:no-repeat;padding-right:40px}
 .field input:focus,.field select:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 4px var(--accent-muted)}
 .field [aria-invalid="true"]{border-color:#ff8a7a}
@@ -264,3 +264,64 @@ body.paused *,body.paused *::before,body.paused *::after{animation-play-state:pa
   .js [data-in]{opacity:1;transform:none}
   .pulse path{stroke-dashoffset:0}
 }
+
+/* ============ Añadidos: pie legal, WhatsApp flotante, aviso de cookies, páginas legales y 404 ============ */
+/* Campo trampa antispam: fuera de la vista y del teclado */
+.hp{position:absolute!important;left:-10000px;width:1px;height:1px;overflow:hidden}
+
+/* Pie */
+.foot__in{align-items:flex-start}
+.foot__links{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:15px}
+.foot__links a,.foot__btn{color:var(--text-secondary);text-decoration:none;background:none;border:0;padding:0;cursor:pointer;font:inherit;min-height:32px;display:inline-flex;align-items:center;transition:color .2s var(--e-out)}
+.foot__links a:hover,.foot__btn:hover{color:var(--text-primary)}
+.foot__note{flex-basis:100%;margin:0}
+@media (pointer:coarse){.foot__links a,.foot__btn{min-height:44px}}
+
+/* Botón flotante de WhatsApp: la reserva siempre a mano */
+.wa-float{position:fixed;z-index:60;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));display:inline-flex;align-items:center;gap:10px;min-height:56px;padding:0 20px 0 16px;border-radius:999px;background:#18763f;color:#fff;font:600 16px/1 var(--f-text);text-decoration:none;box-shadow:0 10px 30px rgba(0,0,0,.35);opacity:0;transform:translateY(16px) scale(.96);pointer-events:none;transition:opacity .35s var(--e-out),transform .35s var(--e-out),background-color .2s var(--e-out)}
+.wa-float svg{width:26px;height:26px;fill:currentColor;flex:none}
+.wa-float.is-in{opacity:1;transform:none;pointer-events:auto}
+.wa-float.is-in.is-top,.wa-float.is-in.is-away{opacity:0;transform:translateY(16px) scale(.96);pointer-events:none}
+@media (hover:hover) and (pointer:fine){.wa-float:hover{background:#12602f}}
+.wa-float:active{transform:scale(.97)}
+@media (max-width:720px){.wa-float{min-height:56px;width:56px;padding:0;justify-content:center}.wa-float span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}}
+body.has-consent .wa-float{bottom:calc(max(16px,env(safe-area-inset-bottom)) + var(--consent-h,0px))}
+
+/* Aviso de cookies: aceptar y rechazar con el mismo peso visual */
+.consent{position:fixed;z-index:70;left:max(16px,env(safe-area-inset-left));bottom:max(16px,env(safe-area-inset-bottom));width:min(420px,calc(100vw - 32px));background:var(--panel);color:var(--text-primary);border:1px solid var(--line-dark);border-radius:18px;padding:20px;box-shadow:0 18px 50px rgba(0,0,0,.45);animation:consent-in .4s var(--e-out) both}
+@keyframes consent-in{from{opacity:0;transform:translateY(12px)}}
+.consent__t{margin:0 0 6px;font:700 22px/1 var(--f-display);text-transform:uppercase}
+.consent__p{margin:0 0 16px;font-size:15px;line-height:1.5;color:var(--text-secondary)}
+.consent__p a{color:var(--text-primary)}
+.consent__btns{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.consent__btn{min-height:46px;border-radius:999px;border:1.5px solid var(--text-primary);background:transparent;color:var(--text-primary);font-weight:600;cursor:pointer;transition:background-color .2s var(--e-out),color .2s var(--e-out)}
+.consent__btn:hover{background:var(--text-primary);color:var(--canvas)}
+@media (max-width:720px){.consent{left:16px;right:16px;width:auto}}
+
+/* Páginas legales y 404 */
+.page-sub{background:var(--paper)}
+.legal{background:var(--paper);color:var(--ink);padding:calc(var(--nav) + clamp(48px,7vw,96px)) 0 clamp(64px,8vw,120px)}
+.legal__in{max-width:760px}
+.legal .kicker{color:var(--accent-deep)}
+.legal__h{max-width:none}
+.legal__date{color:var(--ink-2)}
+.legal h2{font:800 clamp(26px,2.6vw,34px)/1 var(--f-display);text-transform:uppercase;margin:44px 0 12px}
+.legal p,.legal li{font-size:17px;line-height:1.65;color:#26303c;max-width:68ch}
+.legal ul{padding-left:20px}
+.legal a{color:var(--accent-deep)}
+.legal__data{display:grid;grid-template-columns:170px 1fr;gap:10px 20px;margin:18px 0 0;padding:20px;background:#fff;border-radius:16px}
+.legal__data dt{font:500 12px/1.6 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2)}
+.legal__data dd{margin:0}
+.legal__table{overflow-x:auto;margin:16px 0;background:#fff;border-radius:16px}
+.legal table{border-collapse:collapse;width:100%;min-width:560px;font-size:15px}
+.legal th,.legal td{text-align:left;padding:12px 16px;border-bottom:1px solid var(--line-paper);vertical-align:top}
+.legal th{font:500 12px/1.4 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2)}
+mark.pending{background:#ffe2a8;color:#5a3a00;padding:1px 6px;border-radius:6px;font-weight:600}
+@media (max-width:600px){.legal__data{grid-template-columns:1fr;gap:2px 0}.legal__data dd{margin-bottom:12px}}
+.nf{min-height:100svh;display:flex;align-items:center;background:var(--canvas);color:var(--text-primary);padding:calc(var(--nav) + 40px) 0 80px}
+.nf .lede{color:var(--text-secondary)}
+.nf .lede a{color:var(--text-primary)}
+.nf__cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px;margin-top:32px}
+
+.page-sub .nav__cta{margin-left:auto}
+@media (min-width:901px){.page-sub .nav nav{margin-left:auto}.page-sub .nav__cta{margin-left:0}}

@@ -301,7 +301,12 @@ const SCRIPT_URL = document.currentScript ? document.currentScript.src : locatio
     const fill = (tpl, key, val) => tpl.replace('{' + key + '}', val);
     const status = form.querySelector('[data-status]');
     const checks = [['t-name', 't-name-err'], ['t-service', 't-service-err']];
+    const bornAt = Date.now();
     form.addEventListener('submit', (e) => {
+      // Antispam: un robot rellena el campo trampa o envía en menos de 2 segundos
+      const trap = form.querySelector('input[name="empresa"]');
+      if ((trap && trap.value) || Date.now() - bornAt < 2000) { e.preventDefault(); return; }
+      if (trap) trap.disabled = true; // que no viaje en el enlace de WhatsApp
       let bad = 0;
       checks.forEach(([id, err]) => {
         const ok = v(id) !== '';
