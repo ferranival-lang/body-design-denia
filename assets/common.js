@@ -85,7 +85,10 @@
     else if (c !== 'no') showBanner();
   }
 
-  /* ----- Medición de contactos (solo si la analítica está aceptada) ----- */
+  /* ----- Medición de contactos (solo si la analítica está aceptada) -----
+     Conversiones para marcar como «eventos clave» en Google Analytics:
+     reserva_prueba_gracias (llega a la página de gracias), reserva_prueba_whatsapp, contacto_whatsapp, contacto_telefono */
+  if (document.querySelector('.thanks')) track('reserva_prueba_gracias');
   document.addEventListener('click', (e) => {
     const a = e.target.closest('a[href]');
     if (!a) return;

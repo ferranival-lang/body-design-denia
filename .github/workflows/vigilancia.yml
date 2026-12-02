@@ -1,0 +1,27 @@
+# Comprueba cada 30 minutos que la web responde. Si falla, el flujo falla y GitHub
+# envía un email a la cuenta propietaria del repositorio (Settings > Notifications > Actions).
+name: Vigilancia de la web
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  comprobar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Comprobar páginas y vídeo
+        run: |
+          base="https://ferranival-lang.github.io/body-design-denia"
+          fallos=0
+          for p in "/" "/en/" "/entrenamiento-ems-denia" "/pilates-denia" "/assets/site.css" "/assets/hero-scrub.mp4"; do
+            code=$(curl -s -o /dev/null -w "%{http_code}" --max-time 20 --retry 2 --retry-delay 10 "$base$p")
+            echo "$code $p"
+            if [ "$code" != "200" ]; then fallos=$((fallos+1)); fi
+          done
+          if [ "$fallos" -gt 0 ]; then echo "::error::La web no responde bien en $fallos comprobaciones"; exit 1; fi

@@ -322,6 +322,9 @@ const SCRIPT_URL = document.currentScript ? document.currentScript.src : locatio
       if (v('t-time')) parts.push(fill(d.msgTime, 'time', v('t-time')));
       form.querySelector('input[name="text"]').value = parts.join(' ');
       status.textContent = form.dataset.msgOk || 'Se abre WhatsApp con tu mensaje listo. Solo tienes que pulsar enviar.';
+      // página de gracias: WhatsApp se abre en otra pestaña y esta pasa a la confirmación
+      try { sessionStorage.setItem('bd-wa-last', parts.join(' ')); } catch { /* sin almacenamiento */ }
+      if (form.dataset.thanks) setTimeout(() => { location.href = form.dataset.thanks; }, 700);
     });
   });
 

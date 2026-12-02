@@ -30,7 +30,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800&family=Instrument+Sans:wght@400;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="assets/hero-ending.jpg" media="(max-width: 720px), (orientation: portrait) and (max-width: 1024px), (orientation: portrait) and (pointer: coarse), (orientation: landscape) and (pointer: coarse) and (max-height: 560px)" fetchpriority="high">
-<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/site.css?v=0ea16907">
 <script>document.documentElement.classList.add('js')</script>
 <script type="application/ld+json">
 {
@@ -112,7 +112,6 @@
 
 <main id="main" tabindex="-1">
 
-  <!-- PORTADA: vídeo que avanza con el scroll (escritorio) o imagen fija (móvil y movimiento reducido) -->
   <section class="hero" id="top" aria-label="Portada">
     <div class="stage">
       <div class="poster" aria-hidden="true"></div>
@@ -140,7 +139,6 @@
       <p class="cue mono" aria-hidden="true">Baja para entrar</p>
     </div>
 
-    <!-- Portada fija: móviles, tabletas en vertical y movimiento reducido -->
     <div class="hero-static">
       <div class="hero-static__img" aria-hidden="true"></div>
       <div class="settle-word settle-word--static" aria-hidden="true"><span>IMPULSO</span></div>
@@ -155,7 +153,6 @@
 
   <div class="pulse" aria-hidden="true"><svg viewBox="0 0 1200 80" preserveAspectRatio="none"><path pathLength="1" d="M0 52H380L404 52 430 14 462 70 492 6 522 64 546 40 566 52H1200"/></svg></div>
 
-  <!-- 1. CÓMO ES UNA SESIÓN -->
   <section class="sec sec--paper steps" id="sesion" aria-labelledby="sesion-h">
     <div class="wrap">
       <header class="steps__head" data-in>
@@ -182,7 +179,6 @@
     </div>
   </section>
 
-  <!-- 2. EL MOMENTO INTERACTIVO: activar el chaleco -->
   <section class="sec sec--dark vest" id="chaleco" aria-labelledby="chaleco-h">
     <div class="wrap vest__grid">
       <div class="vest__copy" data-in>
@@ -217,7 +213,6 @@
     </div>
   </section>
 
-  <!-- 3. SERVICIOS -->
   <section class="sec sec--paper services" id="servicios" aria-labelledby="servicios-h">
     <div class="wrap services__grid">
       <div class="services__head" data-in>
@@ -228,19 +223,19 @@
       <ul class="svc" data-in>
         <li class="svc__item">
           <img src="assets/img/bd-7636-500.webp" srcset="assets/img/bd-7636-500.webp 500w, assets/img/bd-7636-960.webp 960w" sizes="150px" width="960" height="1280" alt="Una clienta con chaleco EMS hace una plancha guiada por la entrenadora" loading="lazy" decoding="async">
-          <div><h3>Electroestimulación</h3><p>Sesiones de 20 minutos con chaleco sin cables y un entrenador solo para ti.</p></div>
+          <div><h3>Electroestimulación</h3><p>Sesiones de 20 minutos con chaleco sin cables y un entrenador solo para ti.</p><a class="svc__more" href="entrenamiento-ems-denia">Más sobre el entrenamiento EMS</a></div>
         </li>
         <li class="svc__item">
           <img src="assets/img/bd-7323-500.webp" srcset="assets/img/bd-7323-500.webp 500w, assets/img/bd-7323-960.webp 960w" sizes="150px" width="960" height="1280" alt="Ejercicio de pilates con pelota sobre el reformer, guiado por la entrenadora" loading="lazy" decoding="async">
-          <div><h3>Pilates</h3><p>Clases de 4 personas como máximo, adaptadas a tu nivel y a tu espalda.</p></div>
+          <div><h3>Pilates</h3><p>Clases de 4 personas como máximo, adaptadas a tu nivel y a tu espalda.</p><a class="svc__more" href="pilates-denia">Más sobre el pilates</a></div>
         </li>
         <li class="svc__item">
           <img src="assets/img/us-cycle-500.webp" srcset="assets/img/us-cycle-500.webp 500w, assets/img/us-cycle-960.webp 960w" sizes="150px" width="960" height="720" alt="Un ciclista en posición aerodinámica sobre una bicicleta de contrarreloj" loading="lazy" decoding="async">
-          <div><h3>Biomecánica de ciclismo</h3><p>Ajustamos tu posición en la bici con el método Custom4.us.</p></div>
+          <div><h3>Biomecánica de ciclismo</h3><p>Ajustamos tu posición en la bici con el método Custom4.us.</p><a class="svc__more" href="biomecanica-ciclismo-running-denia">Más sobre la biomecánica de ciclismo</a></div>
         </li>
         <li class="svc__item">
           <img src="assets/img/us-run-500.webp" srcset="assets/img/us-run-500.webp 500w, assets/img/us-run-960.webp 960w" sizes="150px" width="960" height="1200" alt="Un corredor en plena zancada sobre una pista, con luz de atardecer" loading="lazy" decoding="async">
-          <div><h3>Biomecánica de carrera</h3><p>Estudiamos tu forma de correr para ajustar técnica y entrenamiento.</p></div>
+          <div><h3>Biomecánica de carrera</h3><p>Estudiamos tu forma de correr para ajustar técnica y entrenamiento.</p><a class="svc__more" href="biomecanica-ciclismo-running-denia">Más sobre la biomecánica de carrera</a></div>
         </li>
       </ul>
     </div>
@@ -248,11 +243,9 @@
 
   <div class="pulse pulse--dark" aria-hidden="true"><svg viewBox="0 0 1200 80" preserveAspectRatio="none"><path pathLength="1" d="M0 30H700L724 30 750 70 782 12 812 74 842 18 866 40 886 30H1200"/></svg></div>
 
-  <!-- 4. DUDAS -->
   <section class="sec sec--dark faq" id="dudas" aria-labelledby="dudas-h">
     <div class="wrap faq__grid">
       <h2 id="dudas-h" class="h2 faq__title" data-in>Lo que nos preguntáis antes de empezar</h2>
-      <!-- RESPUESTAS POR CONFIRMAR con el centro antes de publicar -->
       <div class="faq__list">
         <details class="faq__item" data-in><summary>¿Es seguro?</summary><p>Antes de empezar repasamos tu salud contigo. El entrenador sube la intensidad poco a poco y la regula zona a zona durante toda la sesión. Con marcapasos, embarazo o epilepsia no se puede hacer: cuéntanos tu caso.</p></details>
         <details class="faq__item" data-in><summary>¿Duele?</summary><p>Notarás un hormigueo y los músculos trabajando. Si algo te molesta, el entrenador baja la intensidad al momento.</p></details>
@@ -263,7 +256,6 @@
     </div>
   </section>
 
-  <!-- 5. OPINIONES (fragmentos reales de Google) -->
   <section class="sec sec--paper reviews" id="opiniones" aria-labelledby="opiniones-h">
     <div class="wrap">
       <div class="reviews__top" data-in>
@@ -279,7 +271,6 @@
     </div>
   </section>
 
-  <!-- 6. LA ÚNICA LLAMADA A LA ACCIÓN -->
   <section class="sec sec--dark trial" id="prueba" aria-labelledby="prueba-h">
     <div class="wrap trial__grid">
       <div class="trial__copy" data-in>
@@ -292,7 +283,7 @@
         </ul>
         <a class="link link--light" href="tel:+34966423650">¿Prefieres llamar? 966 423 650</a>
       </div>
-      <form class="form" action="https://wa.me/34630863355" method="get" target="_blank" rel="noopener" novalidate data-wa data-in
+      <form class="form" data-thanks="gracias" action="https://wa.me/34630863355" method="get" target="_blank" rel="noopener" novalidate data-wa data-in
             data-msg-hello="Hola, soy {name}." data-msg-service="Me gustaría reservar una sesión de prueba de {service}." data-msg-generic="Me gustaría reservar una sesión de prueba."
             data-msg-goal="Mi objetivo: {goal}." data-msg-time="Me viene mejor {time}."
             data-msg-fix="Revisa los campos marcados." data-msg-ok="Se abre WhatsApp con tu mensaje listo. Solo tienes que pulsar enviar.">
@@ -333,7 +324,6 @@
     </div>
   </section>
 
-  <!-- 7. CONTACTO -->
   <section class="sec sec--paper contact" id="contacto" aria-labelledby="contacto-h">
     <div class="wrap contact__grid">
       <div data-in>
@@ -347,7 +337,6 @@
         <li><span class="mono">Email</span><a href="mailto:info@bodydesigndenia.com">info@bodydesigndenia.com</a></li>
         <li><span class="mono">Instagram</span><a href="https://www.instagram.com/bodydesigndeniaems/" target="_blank" rel="noopener">@bodydesigndeniaems</a></li>
       </ul>
-      <!-- HORARIO SIN CONFIRMAR: tomado de la web antigua -->
       <dl class="contact__hours" data-in>
         <dt class="mono">Horario</dt><dd></dd>
         <dt>Lunes, martes, jueves y viernes</dt><dd>8:30 a 18:00</dd>
@@ -360,16 +349,21 @@
 
 <footer class="foot">
   <div class="wrap foot__in">
-    <a class="wm" href="#top"><span>BODY DESIGN</span><small>DÉNIA</small></a>
-    <nav class="foot__links" aria-label="Información legal">
-      <a href="aviso-legal.html">Aviso legal</a><a href="privacidad.html">Privacidad</a><a href="cookies.html">Cookies</a><button type="button" class="foot__btn" data-consent-open hidden>Preferencias de cookies</button>
-    </nav>
+    <div class="foot__brand">
+      <a class="wm" href="#top"><span>BODY DESIGN</span><small>DÉNIA</small></a>
+      <ul class="foot__social">
+        <li><a href="https://www.instagram.com/bodydesigndeniaems/" target="_blank" rel="noopener" aria-label="Instagram de Body Design Dénia"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.4" cy="6.6" r="1.2" fill="currentColor"/></svg></a></li>
+        <li><a href="https://www.facebook.com/bodydesigndenia" target="_blank" rel="noopener" aria-label="Facebook de Body Design Dénia"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13.6 21v-7.6h2.6l.4-3h-3V8.5c0-.9.3-1.5 1.5-1.5h1.6V4.3c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.9v3h2.6V21z"/></svg></a></li>
+      </ul>
+    </div>
+    <nav class="foot__links" aria-label="Servicios"><a href="entrenamiento-ems-denia">Entrenamiento EMS</a><a href="pilates-denia">Pilates</a><a href="biomecanica-ciclismo-running-denia">Biomecánica</a></nav>
+    <nav class="foot__links" aria-label="Información legal"><a href="aviso-legal">Aviso legal</a><a href="privacidad">Privacidad</a><a href="cookies">Cookies</a><button type="button" class="foot__btn" data-consent-open hidden>Preferencias de cookies</button></nav>
     <p class="t-small foot__note">Imagen de portada recreada con IA. Fotos del centro: Body Design Dénia. Fotos de ciclismo y carrera: Unsplash.</p>
   </div>
 </footer>
 <a class="wa-float" href="https://wa.me/34630863355?text=Hola%2C%20me%20gustar%C3%ADa%20reservar%20una%20sesi%C3%B3n%20de%20prueba." target="_blank" rel="noopener" data-track="flotante" aria-label="Reservar por WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3Zm0 23.6a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 1 1 16 26.6Zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.9 1 3.9.8a3.3 3.3 0 0 0 2.2-1.5 2.7 2.7 0 0 0 .2-1.5c-.1-.2-.3-.3-.6-.4Z"/></svg><span>Reservar por WhatsApp</span></a>
 
-<script src="assets/common.js" defer></script>
-<script src="assets/site.js" defer></script>
+<script src="assets/common.js?v=ecf7d699" defer></script>
+<script src="assets/site.js?v=5347ebbf" defer></script>
 </body>
 </html>

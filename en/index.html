@@ -30,7 +30,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800&family=Instrument+Sans:wght@400;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="../assets/hero-ending.jpg" media="(max-width: 720px), (orientation: portrait) and (max-width: 1024px), (orientation: portrait) and (pointer: coarse), (orientation: landscape) and (pointer: coarse) and (max-height: 560px)" fetchpriority="high">
-<link rel="stylesheet" href="../assets/site.css">
+<link rel="stylesheet" href="../assets/site.css?v=0ea16907">
 <script>document.documentElement.classList.add('js')</script>
 <script type="application/ld+json">
 {
@@ -112,7 +112,6 @@
 
 <main id="main" tabindex="-1">
 
-  <!-- PORTADA: vídeo que avanza con el scroll (escritorio) o imagen fija (móvil y movimiento reducido) -->
   <section class="hero" id="top" aria-label="Intro">
     <div class="stage">
       <div class="poster" aria-hidden="true"></div>
@@ -140,7 +139,6 @@
       <p class="cue mono" aria-hidden="true">Scroll to enter</p>
     </div>
 
-    <!-- Portada fija: móviles, tabletas en vertical y movimiento reducido -->
     <div class="hero-static">
       <div class="hero-static__img" aria-hidden="true"></div>
       <div class="settle-word settle-word--static" aria-hidden="true"><span>IMPULSO</span></div>
@@ -155,7 +153,6 @@
 
   <div class="pulse" aria-hidden="true"><svg viewBox="0 0 1200 80" preserveAspectRatio="none"><path pathLength="1" d="M0 52H380L404 52 430 14 462 70 492 6 522 64 546 40 566 52H1200"/></svg></div>
 
-  <!-- 1. CÓMO ES UNA SESIÓN -->
   <section class="sec sec--paper steps" id="sesion" aria-labelledby="sesion-h">
     <div class="wrap">
       <header class="steps__head" data-in>
@@ -182,7 +179,6 @@
     </div>
   </section>
 
-  <!-- 2. EL MOMENTO INTERACTIVO: activar el chaleco -->
   <section class="sec sec--dark vest" id="chaleco" aria-labelledby="chaleco-h">
     <div class="wrap vest__grid">
       <div class="vest__copy" data-in>
@@ -217,7 +213,6 @@
     </div>
   </section>
 
-  <!-- 3. SERVICIOS -->
   <section class="sec sec--paper services" id="servicios" aria-labelledby="servicios-h">
     <div class="wrap services__grid">
       <div class="services__head" data-in>
@@ -248,11 +243,9 @@
 
   <div class="pulse pulse--dark" aria-hidden="true"><svg viewBox="0 0 1200 80" preserveAspectRatio="none"><path pathLength="1" d="M0 30H700L724 30 750 70 782 12 812 74 842 18 866 40 886 30H1200"/></svg></div>
 
-  <!-- 4. DUDAS -->
   <section class="sec sec--dark faq" id="dudas" aria-labelledby="dudas-h">
     <div class="wrap faq__grid">
       <h2 id="dudas-h" class="h2 faq__title" data-in>What people ask us before they start</h2>
-      <!-- RESPUESTAS POR CONFIRMAR con el centro antes de publicar -->
       <div class="faq__list">
         <details class="faq__item" data-in><summary>Is it safe?</summary><p>Before you start we go over your health with you. Your trainer raises the intensity little by little and sets it area by area for the whole session. It is not suitable with a pacemaker, during pregnancy or with epilepsy: tell us about your case.</p></details>
         <details class="faq__item" data-in><summary>Does it hurt?</summary><p>You feel a tingling and your muscles working. If anything bothers you, your trainer turns the intensity down straight away.</p></details>
@@ -263,7 +256,6 @@
     </div>
   </section>
 
-  <!-- 5. OPINIONES (fragmentos reales de Google) -->
   <section class="sec sec--paper reviews" id="opiniones" aria-labelledby="opiniones-h">
     <div class="wrap">
       <div class="reviews__top" data-in>
@@ -279,7 +271,6 @@
     </div>
   </section>
 
-  <!-- 6. LA ÚNICA LLAMADA A LA ACCIÓN -->
   <section class="sec sec--dark trial" id="prueba" aria-labelledby="prueba-h">
     <div class="wrap trial__grid">
       <div class="trial__copy" data-in>
@@ -292,7 +283,7 @@
         </ul>
         <a class="link link--light" href="tel:+34966423650">Rather call? +34 966 423 650</a>
       </div>
-      <form class="form" action="https://wa.me/34630863355" method="get" target="_blank" rel="noopener" novalidate data-wa data-in
+      <form class="form" data-thanks="gracias" action="https://wa.me/34630863355" method="get" target="_blank" rel="noopener" novalidate data-wa data-in
             data-msg-hello="Hi, I'm {name}." data-msg-service="I'd like to book a trial session of {service}." data-msg-generic="I'd like to book a trial session."
             data-msg-goal="My goal: {goal}." data-msg-time="The best time for me is {time}."
             data-msg-fix="Please check the marked fields." data-msg-ok="WhatsApp opens with your message ready. You just tap send.">
@@ -333,7 +324,6 @@
     </div>
   </section>
 
-  <!-- 7. CONTACTO -->
   <section class="sec sec--paper contact" id="contacto" aria-labelledby="contacto-h">
     <div class="wrap contact__grid">
       <div data-in>
@@ -347,7 +337,6 @@
         <li><span class="mono">Email</span><a href="mailto:info@bodydesigndenia.com">info@bodydesigndenia.com</a></li>
         <li><span class="mono">Instagram</span><a href="https://www.instagram.com/bodydesigndeniaems/" target="_blank" rel="noopener">@bodydesigndeniaems</a></li>
       </ul>
-      <!-- HORARIO SIN CONFIRMAR: tomado de la web antigua -->
       <dl class="contact__hours" data-in>
         <dt class="mono">Opening hours</dt><dd></dd>
         <dt>Monday, Tuesday, Thursday and Friday</dt><dd>8:30 to 18:00</dd>
@@ -360,16 +349,20 @@
 
 <footer class="foot">
   <div class="wrap foot__in">
-    <a class="wm" href="#top"><span>BODY DESIGN</span><small>DÉNIA</small></a>
-    <nav class="foot__links" aria-label="Legal information (in Spanish)">
-      <a href="../aviso-legal.html" hreflang="es">Legal notice</a><a href="../privacidad.html" hreflang="es">Privacy</a><a href="../cookies.html" hreflang="es">Cookies</a><button type="button" class="foot__btn" data-consent-open hidden>Cookie settings</button>
-    </nav>
+    <div class="foot__brand">
+      <a class="wm" href="#top"><span>BODY DESIGN</span><small>DÉNIA</small></a>
+      <ul class="foot__social">
+        <li><a href="https://www.instagram.com/bodydesigndeniaems/" target="_blank" rel="noopener" aria-label="Body Design Dénia on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.4" cy="6.6" r="1.2" fill="currentColor"/></svg></a></li>
+        <li><a href="https://www.facebook.com/bodydesigndenia" target="_blank" rel="noopener" aria-label="Body Design Dénia on Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13.6 21v-7.6h2.6l.4-3h-3V8.5c0-.9.3-1.5 1.5-1.5h1.6V4.3c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.9v3h2.6V21z"/></svg></a></li>
+      </ul>
+    </div>
+    <nav class="foot__links" aria-label="Legal information (in Spanish)"><a href="../aviso-legal" hreflang="es">Legal notice</a><a href="../privacidad" hreflang="es">Privacy</a><a href="../cookies" hreflang="es">Cookies</a><button type="button" class="foot__btn" data-consent-open hidden>Cookie settings</button></nav>
     <p class="t-small foot__note">Intro image recreated with AI. Studio photos: Body Design Dénia. Cycling and running photos: Unsplash.</p>
   </div>
 </footer>
 <a class="wa-float" href="https://wa.me/34630863355?text=Hi%2C%20I%27d%20like%20to%20book%20a%20trial%20session." target="_blank" rel="noopener" data-track="flotante" aria-label="Book on WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3Zm0 23.6a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 1 1 16 26.6Zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.9 1 3.9.8a3.3 3.3 0 0 0 2.2-1.5 2.7 2.7 0 0 0 .2-1.5c-.1-.2-.3-.3-.6-.4Z"/></svg><span>Book on WhatsApp</span></a>
 
-<script src="../assets/common.js" defer></script>
-<script src="../assets/site.js" defer></script>
+<script src="../assets/common.js?v=ecf7d699" defer></script>
+<script src="../assets/site.js?v=5347ebbf" defer></script>
 </body>
 </html>
